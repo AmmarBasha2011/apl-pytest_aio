@@ -1,20 +1,20 @@
 {
-  "name": "pytest_aio",
-  "package": "pytest-aio",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_aio — مكتبة pytest_aio للغة APL للغة APL",
-  "description": "مكتبة pytest_aio للغة APL. كلمات عربية للغة APL تلف حزمة pytest_aio.",
-  "entry": "pytest_aio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-aio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_aio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_aio"
+ "name": "pytest_aio",
+ "package": "pytest-aio",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_aio للغة APL",
+ "description": "مكتبة pytest_aio للغة APL. كلمات عربية للغة APL تلف حزمة pytest_aio.",
+ "entry": "pytest_aio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-aio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_aio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_aio"
 }
